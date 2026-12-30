@@ -9,11 +9,12 @@ export const ALIASES={
  "Urban Co-operative Banks":["urban co-operative bank","urban cooperative bank","urban co-operative banks","ucb"],
  "Rural Co-operative Banks":["rural co-operative bank","rural cooperative bank","rural co-operative banks"],
  "All India Financial Institutions":["all india financial institution","all india financial institutions","aifi"],
- "Non-Banking Financial Companies":["non-banking financial compan","nbfc"],
- "Asset Reconstruction Companies":["asset reconstruction compan","arc"]};
-export function detectEntity(q){const s=" "+q.toLowerCase()+" ";let best=null,bestLen=0;
- for(const[e,aliases]of Object.entries(ALIASES))for(const a of aliases)
-  if(s.includes(a)&&a.length>bestLen){best=e;bestLen=a.length}return best}
+ "Non-Banking Financial Companies":["non-banking financial company","non-banking financial companies","nbfc"],
+ "Asset Reconstruction Companies":["asset reconstruction company","asset reconstruction companies","arc"]};
+export function detectEntity(q){const s=q.toLowerCase();let best=null,bestLen=0;
+ for(const[e,aliases]of Object.entries(ALIASES))for(const a of aliases){
+  const re=new RegExp("\\b"+a.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\b");
+  if(re.test(s)&&a.length>bestLen){best=e;bestLen=a.length}}return best}
 const tok=s=>(s.toLowerCase().match(/[a-z0-9]+/g)||[]);
 export function buildIndex(records){const docs=records.map(r=>tok(r.entity+" "+r.text));
  const df={};docs.forEach(d=>new Set(d).forEach(t=>df[t]=(df[t]||0)+1));
