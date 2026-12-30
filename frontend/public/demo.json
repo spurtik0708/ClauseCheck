@@ -2,25 +2,25 @@
  "label": "Saved real outputs, static demo, RBI KYC Directions 2025",
  "results": {
   "bm25": {
-   "hit_at_5": 42,
+   "hit_at_5": 41,
    "total": 45,
-   "rate": 0.9333
+   "rate": 0.9111
   },
   "embed": {
+   "hit_at_5": 38,
+   "total": 45,
+   "rate": 0.8444
+  },
+  "hybrid": {
    "hit_at_5": 39,
    "total": 45,
    "rate": 0.8667
   },
-  "hybrid": {
-   "hit_at_5": 40,
-   "total": 45,
-   "rate": 0.8889
-  },
   "answering": {
-   "citation_accuracy": 0.8444,
-   "correct_citations": 38,
+   "citation_accuracy": 0.8667,
+   "correct_citations": 39,
    "answerable": 45,
-   "unsupported_answers": 10,
+   "unsupported_answers": 9,
    "correct_refusals": 12,
    "unanswerable": 15,
    "refusal_rate": 0.8
@@ -29,8 +29,11 @@
  "samples": [
   {
    "q": "Commercial Banks periodic updation KYC risk based",
-   "answer": "42. Updation / Periodic Updation of KYC (1) The bank shall adopt a risk-based approach for periodic updation of KYC ensuring that it keeps the information or data collected under CDD is kept up-to-date and relevant, particularly where there is high risk. However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation. The bank shall document its policy in this regard as part of the bank\u2019s ",
-   "score": 14.619,
+   "answer": "Updation / Periodic Updation of KYC (1) The bank shall adopt a risk-based approach for periodic updation of KYC ensuring that it keeps the information or data collected under CDD is kept up-to-date and relevant, particularly where there is high risk. However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation. (v) The bank shall adopt a risk-based approach with respect to periodic updation of KYC.",
+   "score": 14.278,
+   "entity_detected": "Commercial Banks",
+   "entity_shown": "Commercial Banks",
+   "note": "Filtered to Commercial Banks.",
    "citation": {
     "entity": "Commercial Banks",
     "clause": "42",
@@ -41,8 +44,11 @@
   },
   {
    "q": "Commercial Banks V-CIP new customer onboarding",
-   "answer": "26. The bank may undertake V-CIP to carry out: (1) CDD in case of new customer onboarding for individual customers, proprietor in case of proprietorship firm, authorised signatories and Beneficial Owners (BOs) in case of Legal Entity (LE) customers. Provided that in case of CDD of a proprietorship firm, the bank shall also obtain the equivalent e-document of the activity proofs with respect to the proprietorship firm, as mentioned in paragraph 31 and paragraph 32, apart from undertaking CDD of the proprietor. (2) Conversion of existing accounts opened in non-face-to-face mode using Aadhaar OTP",
-   "score": 15.981,
+   "answer": "26. The bank may undertake V-CIP to carry out: (1) CDD in case of new customer onboarding for individual customers, proprietor in case of proprietorship firm, authorised signatories and Beneficial Owners (BOs) in case of Legal Entity (LE) customers. Provided that in case of CDD of a proprietorship firm, the bank shall also obtain the equivalent e-document of the activity proofs with respect to the proprietorship firm, as mentioned in paragraph 31 and paragraph 32, apart from undertaking CDD of the proprietor.",
+   "score": 16.423,
+   "entity_detected": "Commercial Banks",
+   "entity_shown": "Commercial Banks",
+   "note": "Filtered to Commercial Banks.",
    "citation": {
     "entity": "Commercial Banks",
     "clause": "26",
@@ -55,7 +61,11 @@
    "q": "What is RBI repo rate today",
    "answer": "not found",
    "citation": null,
-   "score": 4.685
+   "score": 4.731,
+   "entity_detected": null,
+   "entity_shown": null,
+   "note": "Not found. Name an entity (e.g. NBFC, Payments Banks) to filter."
   }
- ]
+ ],
+ "threshold": 9.5
 }
