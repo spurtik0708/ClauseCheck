@@ -1,7 +1,8 @@
 # ClauseCheck
-Answers questions about public RBI KYC Directions 2025 with exact citations.
-Source: Reserve Bank of India, acknowledged. Not legal advice, no endorsement.
-788 clauses, 10 Directions. BM25 hit@5 93.3%, TF-IDF 86.7%, hybrid 88.9%.
-Citation accuracy 84.4%, correct refusals 10/15 (generated results.json).
-Extractive answers only, weak support = "not found". No paid model, no keys.
-Static demo shows saved real outputs, labelled.
+Exact-citation assistant for public RBI KYC Directions 2025.
+Live: https://spurtik0708.github.io/ClauseCheck/ · Docs: PROJECT.md
+788 clauses · BM25 hit@5 93.3% · citation accuracy 84.4% ·
+correct refusals 12/15 · extractive only, weak support = not found.
+Source: RBI acknowledged. Not legal advice. $0, no API keys.
+Run: cd backend && pip install -r requirements.txt && uvicorn app.main:app
+Tests: python -m pytest -q · Eval: python -m app.evaluate
