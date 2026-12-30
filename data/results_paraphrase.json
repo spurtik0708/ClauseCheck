@@ -1,0 +1,502 @@
+{
+ "total": 40,
+ "tune_half": 20,
+ "report_half": 20,
+ "tuned_threshold": 9.5,
+ "tune": {
+  "correct_citations": 9,
+  "answerable": 15,
+  "correct_refusals": 5,
+  "off_topic": 5
+ },
+ "report": {
+  "correct_citations": 11,
+  "answerable": 15,
+  "citation_rate": 0.7333,
+  "correct_refusals": 2,
+  "off_topic": 5,
+  "refusal_rate": 0.4
+ },
+ "detail": [
+  {
+   "q": "Who must approve a commercial bank's customer-identification policy?",
+   "expected": [
+    "Commercial Banks",
+    "6"
+   ],
+   "got": [
+    "Commercial Banks",
+    "6"
+   ],
+   "score": 14.576
+  },
+  {
+   "q": "What app must a commercial bank offer at touch points for digital identity checks?",
+   "expected": [
+    "Commercial Banks",
+    "24"
+   ],
+   "got": [
+    "Commercial Banks",
+    "24"
+   ],
+   "score": 10.651
+  },
+  {
+   "q": "How often must a commercial bank refresh KYC records based on customer risk?",
+   "expected": [
+    "Commercial Banks",
+    "42"
+   ],
+   "got": [
+    "Commercial Banks",
+    "65"
+   ],
+   "score": 13.381
+  },
+  {
+   "q": "Which body approves KYC policy at a small finance bank?",
+   "expected": [
+    "Small Finance Banks",
+    "6"
+   ],
+   "got": [
+    "Small Finance Banks",
+    "6"
+   ],
+   "score": 13.847
+  },
+  {
+   "q": "What policy decides which customers a small finance bank may onboard?",
+   "expected": [
+    "Small Finance Banks",
+    "16"
+   ],
+   "got": [
+    "Small Finance Banks",
+    "20"
+   ],
+   "score": 12.076
+  },
+  {
+   "q": "For a company account, whose ultimate ownership must a small finance bank identify?",
+   "expected": [
+    "Small Finance Banks",
+    "38"
+   ],
+   "got": [
+    "Small Finance Banks",
+    "38"
+   ],
+   "score": 14.707
+  },
+  {
+   "q": "What digital KYC facility should a payments bank provide customers?",
+   "expected": [
+    "Payments Banks",
+    "24"
+   ],
+   "got": [
+    "Payments Banks",
+    "44"
+   ],
+   "score": 13.207
+  },
+  {
+   "q": "How does a payments bank periodically update customer KYC by risk?",
+   "expected": [
+    "Payments Banks",
+    "42"
+   ],
+   "got": [
+    "Payments Banks",
+    "42"
+   ],
+   "score": 12.672
+  },
+  {
+   "q": "Where must a payments bank register non-profit customers?",
+   "expected": [
+    "Payments Banks",
+    "50"
+   ],
+   "got": [
+    "Payments Banks",
+    "50"
+   ],
+   "score": 18.0
+  },
+  {
+   "q": "Can a local area bank open an anonymous or fictitious-name account?",
+   "expected": [
+    "Local Area Banks",
+    "16"
+   ],
+   "got": [
+    "Local Area Banks",
+    "16"
+   ],
+   "score": 22.199
+  },
+  {
+   "q": "What consent is needed for Aadhaar OTP e-KYC without meeting the customer at a local area bank?",
+   "expected": [
+    "Local Area Banks",
+    "24"
+   ],
+   "got": [
+    "Local Area Banks",
+    "24"
+   ],
+   "score": 22.018
+  },
+  {
+   "q": "How must a local area bank monitor whether transactions match what it knows about customers?",
+   "expected": [
+    "Local Area Banks",
+    "38"
+   ],
+   "got": [
+    "Local Area Banks",
+    "20"
+   ],
+   "score": 16.529
+  },
+  {
+   "q": "What accounts are barred under a regional rural bank's customer acceptance rules?",
+   "expected": [
+    "Regional Rural Banks",
+    "16"
+   ],
+   "got": [
+    "Regional Rural Banks",
+    "17"
+   ],
+   "score": 14.5
+  },
+  {
+   "q": "When must a regional rural bank obtain PAN or Form 60 from existing customers?",
+   "expected": [
+    "Regional Rural Banks",
+    "42"
+   ],
+   "got": [
+    "Regional Rural Banks",
+    "42"
+   ],
+   "score": 21.532
+  },
+  {
+   "q": "On which portal are non-profit customers registered by a regional rural bank?",
+   "expected": [
+    "Regional Rural Banks",
+    "50"
+   ],
+   "got": [
+    "Regional Rural Banks",
+    "50"
+   ],
+   "score": 26.039
+  },
+  {
+   "q": "What customer acceptance prohibitions apply at an urban co-operative bank?",
+   "expected": [
+    "Urban Co-operative Banks",
+    "16"
+   ],
+   "got": [
+    "Urban Co-operative Banks",
+    "15"
+   ],
+   "score": 14.51
+  },
+  {
+   "q": "What conditions govern OTP-based Aadhaar e-KYC at an urban co-operative bank?",
+   "expected": [
+    "Urban Co-operative Banks",
+    "24"
+   ],
+   "got": [
+    "Urban Co-operative Banks",
+    "24"
+   ],
+   "score": 24.166
+  },
+  {
+   "q": "How does an urban co-operative bank carry out ongoing customer due diligence?",
+   "expected": [
+    "Urban Co-operative Banks",
+    "38"
+   ],
+   "got": [
+    "Urban Co-operative Banks",
+    "38"
+   ],
+   "score": 17.751
+  },
+  {
+   "q": "Can a rural co-operative bank open accounts in fake names?",
+   "expected": [
+    "Rural Co-operative Banks",
+    "16"
+   ],
+   "got": [
+    "Rural Co-operative Banks",
+    "45"
+   ],
+   "score": 12.187
+  },
+  {
+   "q": "What ongoing checks ensure rural co-operative bank transactions fit customer profiles?",
+   "expected": [
+    "Rural Co-operative Banks",
+    "38"
+   ],
+   "got": [
+    "Rural Co-operative Banks",
+    "38"
+   ],
+   "score": 15.607
+  },
+  {
+   "q": "By when should existing rural co-operative bank customers furnish PAN or Form 60?",
+   "expected": [
+    "Rural Co-operative Banks",
+    "42"
+   ],
+   "got": [
+    "Rural Co-operative Banks",
+    "42"
+   ],
+   "score": 21.359
+  },
+  {
+   "q": "Who approves the KYC policy of an AIFI?",
+   "expected": [
+    "All India Financial Institutions",
+    "6"
+   ],
+   "got": [
+    "All India Financial Institutions",
+    "12"
+   ],
+   "score": 11.623
+  },
+  {
+   "q": "What customer acceptance policy must an AIFI frame?",
+   "expected": [
+    "All India Financial Institutions",
+    "16"
+   ],
+   "got": [
+    "All India Financial Institutions",
+    "16"
+   ],
+   "score": 18.355
+  },
+  {
+   "q": "What digital KYC application must an AIFI make available?",
+   "expected": [
+    "All India Financial Institutions",
+    "24"
+   ],
+   "got": [
+    "All India Financial Institutions",
+    "24"
+   ],
+   "score": 16.052
+  },
+  {
+   "q": "Who approves an NBFC's KYC policy?",
+   "expected": [
+    "Non-Banking Financial Companies",
+    "6"
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "42"
+   ],
+   "score": 13.217
+  },
+  {
+   "q": "How should an NBFC refresh KYC periodically according to risk?",
+   "expected": [
+    "Non-Banking Financial Companies",
+    "42"
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "10"
+   ],
+   "score": 11.006
+  },
+  {
+   "q": "For legal-person accounts, whose beneficial ownership must an NBFC establish?",
+   "expected": [
+    "Non-Banking Financial Companies",
+    "38"
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "38"
+   ],
+   "score": 18.841
+  },
+  {
+   "q": "Can an ARC open an anonymous account?",
+   "expected": [
+    "Asset Reconstruction Companies",
+    "16"
+   ],
+   "got": [
+    "Asset Reconstruction Companies",
+    "16"
+   ],
+   "score": 16.032
+  },
+  {
+   "q": "What transactions must an ARC closely monitor?",
+   "expected": [
+    "Asset Reconstruction Companies",
+    "38"
+   ],
+   "got": [
+    "Asset Reconstruction Companies",
+    "38"
+   ],
+   "score": 9.838
+  },
+  {
+   "q": "What software must an ARC use to spot and report suspicious transactions?",
+   "expected": [
+    "Asset Reconstruction Companies",
+    "50"
+   ],
+   "got": [
+    "Asset Reconstruction Companies",
+    "50"
+   ],
+   "score": 18.999
+  },
+  {
+   "q": "What is the current repo rate set by RBI?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "3"
+   ],
+   "score": 6.987
+  },
+  {
+   "q": "How do I dispute a credit card charge with my bank?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Small Finance Banks",
+    "74"
+   ],
+   "score": 11.309
+  },
+  {
+   "q": "What interest rate do banks pay on savings accounts?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Payments Banks",
+    "74"
+   ],
+   "score": 6.868
+  },
+  {
+   "q": "How can I increase my credit card limit?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Rural Co-operative Banks",
+    "27"
+   ],
+   "score": 9.621
+  },
+  {
+   "q": "What are home loan interest rates today?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Commercial Banks",
+    "4"
+   ],
+   "score": 5.042
+  },
+  {
+   "q": "How do I open a demat account for share trading?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "28"
+   ],
+   "score": 7.168
+  },
+  {
+   "q": "What is the minimum balance for a current account?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Rural Co-operative Banks",
+    "27"
+   ],
+   "score": 9.021
+  },
+  {
+   "q": "How long does a cheque take to clear?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Payments Banks",
+    "74"
+   ],
+   "score": 6.216
+  },
+  {
+   "q": "What documents are needed for a personal loan?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "Non-Banking Financial Companies",
+    "43"
+   ],
+   "score": 7.709
+  },
+  {
+   "q": "How do I block a lost debit card?",
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    "All India Financial Institutions",
+    "69"
+   ],
+   "score": 10.216
+  }
+ ]
+}

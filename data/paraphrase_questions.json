@@ -1,0 +1,242 @@
+[
+ {
+  "q": "Who must approve a commercial bank's customer-identification policy?",
+  "entity": "Commercial Banks",
+  "clause": "6",
+  "answerable": true
+ },
+ {
+  "q": "What app must a commercial bank offer at touch points for digital identity checks?",
+  "entity": "Commercial Banks",
+  "clause": "24",
+  "answerable": true
+ },
+ {
+  "q": "How often must a commercial bank refresh KYC records based on customer risk?",
+  "entity": "Commercial Banks",
+  "clause": "42",
+  "answerable": true
+ },
+ {
+  "q": "Which body approves KYC policy at a small finance bank?",
+  "entity": "Small Finance Banks",
+  "clause": "6",
+  "answerable": true
+ },
+ {
+  "q": "What policy decides which customers a small finance bank may onboard?",
+  "entity": "Small Finance Banks",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "For a company account, whose ultimate ownership must a small finance bank identify?",
+  "entity": "Small Finance Banks",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "What digital KYC facility should a payments bank provide customers?",
+  "entity": "Payments Banks",
+  "clause": "24",
+  "answerable": true
+ },
+ {
+  "q": "How does a payments bank periodically update customer KYC by risk?",
+  "entity": "Payments Banks",
+  "clause": "42",
+  "answerable": true
+ },
+ {
+  "q": "Where must a payments bank register non-profit customers?",
+  "entity": "Payments Banks",
+  "clause": "50",
+  "answerable": true
+ },
+ {
+  "q": "Can a local area bank open an anonymous or fictitious-name account?",
+  "entity": "Local Area Banks",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "What consent is needed for Aadhaar OTP e-KYC without meeting the customer at a local area bank?",
+  "entity": "Local Area Banks",
+  "clause": "24",
+  "answerable": true
+ },
+ {
+  "q": "How must a local area bank monitor whether transactions match what it knows about customers?",
+  "entity": "Local Area Banks",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "What accounts are barred under a regional rural bank's customer acceptance rules?",
+  "entity": "Regional Rural Banks",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "When must a regional rural bank obtain PAN or Form 60 from existing customers?",
+  "entity": "Regional Rural Banks",
+  "clause": "42",
+  "answerable": true
+ },
+ {
+  "q": "On which portal are non-profit customers registered by a regional rural bank?",
+  "entity": "Regional Rural Banks",
+  "clause": "50",
+  "answerable": true
+ },
+ {
+  "q": "What customer acceptance prohibitions apply at an urban co-operative bank?",
+  "entity": "Urban Co-operative Banks",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "What conditions govern OTP-based Aadhaar e-KYC at an urban co-operative bank?",
+  "entity": "Urban Co-operative Banks",
+  "clause": "24",
+  "answerable": true
+ },
+ {
+  "q": "How does an urban co-operative bank carry out ongoing customer due diligence?",
+  "entity": "Urban Co-operative Banks",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "Can a rural co-operative bank open accounts in fake names?",
+  "entity": "Rural Co-operative Banks",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "What ongoing checks ensure rural co-operative bank transactions fit customer profiles?",
+  "entity": "Rural Co-operative Banks",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "By when should existing rural co-operative bank customers furnish PAN or Form 60?",
+  "entity": "Rural Co-operative Banks",
+  "clause": "42",
+  "answerable": true
+ },
+ {
+  "q": "Who approves the KYC policy of an AIFI?",
+  "entity": "All India Financial Institutions",
+  "clause": "6",
+  "answerable": true
+ },
+ {
+  "q": "What customer acceptance policy must an AIFI frame?",
+  "entity": "All India Financial Institutions",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "What digital KYC application must an AIFI make available?",
+  "entity": "All India Financial Institutions",
+  "clause": "24",
+  "answerable": true
+ },
+ {
+  "q": "Who approves an NBFC's KYC policy?",
+  "entity": "Non-Banking Financial Companies",
+  "clause": "6",
+  "answerable": true
+ },
+ {
+  "q": "How should an NBFC refresh KYC periodically according to risk?",
+  "entity": "Non-Banking Financial Companies",
+  "clause": "42",
+  "answerable": true
+ },
+ {
+  "q": "For legal-person accounts, whose beneficial ownership must an NBFC establish?",
+  "entity": "Non-Banking Financial Companies",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "Can an ARC open an anonymous account?",
+  "entity": "Asset Reconstruction Companies",
+  "clause": "16",
+  "answerable": true
+ },
+ {
+  "q": "What transactions must an ARC closely monitor?",
+  "entity": "Asset Reconstruction Companies",
+  "clause": "38",
+  "answerable": true
+ },
+ {
+  "q": "What software must an ARC use to spot and report suspicious transactions?",
+  "entity": "Asset Reconstruction Companies",
+  "clause": "50",
+  "answerable": true
+ },
+ {
+  "q": "What is the current repo rate set by RBI?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "How do I dispute a credit card charge with my bank?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "What interest rate do banks pay on savings accounts?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "How can I increase my credit card limit?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "What are home loan interest rates today?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "How do I open a demat account for share trading?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "What is the minimum balance for a current account?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "How long does a cheque take to clear?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "What documents are needed for a personal loan?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ },
+ {
+  "q": "How do I block a lost debit card?",
+  "entity": null,
+  "clause": null,
+  "answerable": false
+ }
+]
