@@ -44,3 +44,18 @@ def test_no_truncation_mid_sentence():
     assert not any(len(x["text"])==4000 for x in data)
     a=answer("NBFC periodic updation of KYC high risk")
     assert a["answer"].rstrip().endswith((".", "!", "?"))
+
+def test_entity_alias_whole_words_only():
+    assert detect_entity("labour law KYC") is None
+    assert detect_entity("search KYC") is None
+    assert detect_entity("ARC KYC")=="Asset Reconstruction Companies"
+    script=f"""import {{detectEntity}} from '{ROOT}/frontend/src/bm25.js';
+console.log(JSON.stringify(['labour law KYC','search KYC','ARC KYC'].map(detectEntity)))"""
+    out=subprocess.run(["node","--input-type=module","-e",script],
+                       capture_output=True,text=True,check=True).stdout
+    assert json.loads(out)==[None,None,"Asset Reconstruction Companies"]
+
+def test_saved_results_match_fresh_run():
+    from app.evaluate import run
+    saved=json.loads((ROOT/"data/results.json").read_text())
+    assert saved==run()
