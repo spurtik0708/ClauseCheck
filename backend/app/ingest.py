@@ -20,7 +20,7 @@ def clauses(text):
     out=[]
     for i in range(1,len(parts)-1,2):
         body=parts[i+1].strip()
-        if len(body)>40: out.append((parts[i],re.sub(r"\s+"," ",body)[:4000]))
+        if len(body)>40: out.append((parts[i],re.sub(r"\s+"," ",body)))
     return out
 def ingest(out_path):
     records=[]

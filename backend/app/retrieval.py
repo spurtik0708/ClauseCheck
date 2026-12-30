@@ -15,9 +15,10 @@ class Index:
             c=Counter(d); v={t:(1+math.log(n))*self.idf.get(t,0) for t,n in c.items()}
             norm=math.sqrt(sum(x*x for x in v.values())) or 1
             self.vecs.append({t:x/norm for t,x in v.items()})
-    def bm25(self,q,k=5):
+    def bm25(self,q,k=5,entity=None):
         qt=tok(q); scores=[]
         for i,d in enumerate(self.docs):
+            if entity and self.r[i]["entity"]!=entity: continue
             c=Counter(d); s=0
             for t in qt:
                 if t in c: s+=self.idf.get(t,0)*c[t]*2.2/(c[t]+1.2*(0.25+0.75*len(d)/self.avg))
