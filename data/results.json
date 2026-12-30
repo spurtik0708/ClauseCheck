@@ -1,0 +1,26 @@
+{
+ "bm25": {
+  "hit_at_5": 42,
+  "total": 45,
+  "rate": 0.9333
+ },
+ "embed": {
+  "hit_at_5": 39,
+  "total": 45,
+  "rate": 0.8667
+ },
+ "hybrid": {
+  "hit_at_5": 40,
+  "total": 45,
+  "rate": 0.8889
+ },
+ "answering": {
+  "citation_accuracy": 0.8444,
+  "correct_citations": 38,
+  "answerable": 45,
+  "unsupported_answers": 12,
+  "correct_refusals": 10,
+  "unanswerable": 15,
+  "refusal_rate": 0.6667
+ }
+}
