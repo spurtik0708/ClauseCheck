@@ -20,10 +20,10 @@
    "citation_accuracy": 0.8444,
    "correct_citations": 38,
    "answerable": 45,
-   "unsupported_answers": 12,
-   "correct_refusals": 10,
+   "unsupported_answers": 10,
+   "correct_refusals": 12,
    "unanswerable": 15,
-   "refusal_rate": 0.6667
+   "refusal_rate": 0.8
   }
  },
  "samples": [
