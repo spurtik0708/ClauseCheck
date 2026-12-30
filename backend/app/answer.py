@@ -1,6 +1,6 @@
 from app.retrieval import Index, load
 _idx=None
-def answer(q,threshold=8.0):
+def answer(q,threshold=10.0):
     global _idx
     if _idx is None: _idx=Index(load())
     hits=_idx.bm25(q,k=5)
